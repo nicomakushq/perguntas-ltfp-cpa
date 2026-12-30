@@ -584,6 +584,7 @@ O requerimento pode ser entregue ao autor do ato ou à autoridade a quem é diri
 
 ## Mais informação
 
+- [Que leis saem na prova do seu concurso](https://nicomakus.com/funcao-publica/concursos/)
 - [Que leis saem mais nas provas de conhecimentos](https://nicomakus.com/funcao-publica/que-leis-saem/)
 - [Prazos do CPA](https://nicomakus.com/funcao-publica/prazos-cpa/)
 - [Prazos e números da LTFP](https://nicomakus.com/funcao-publica/numeros-ltfp/)
